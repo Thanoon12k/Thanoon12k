@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://make1it.pythonanywhere.com">
+<a href="https://thanoon-pro.netlify.app/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
   <img src="assets/hero-light.png" width="100%" alt="Thanoon Younis Mohammed — Flutter & Django developer, tech trainer and researcher">
@@ -9,7 +9,7 @@
 
 <a href="https://github.com/Thanoon12k"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=700&color=FF5C39&center=true&vCenter=true&width=620&lines=Flutter+%26+Django+full-stack+developer;AI+%2B+IoT+%2B+hardware+integrator;University+tech+trainer+%F0%9F%8E%93;Published+researcher+%F0%9F%93%9A;I+automate+everything+%E2%9A%99%EF%B8%8F" width="90%" alt="Flutter & Django developer · AI + IoT · trainer · researcher"></a>
 
-<a href="https://make1it.pythonanywhere.com"><img src="https://img.shields.io/badge/🌐_Portfolio-make1it.pythonanywhere.com-FFC93C?style=for-the-badge&labelColor=16130D" alt="Portfolio"></a>
+<a href="https://thanoon-pro.netlify.app/"><img src="https://img.shields.io/badge/🌐_Portfolio-thanoon--pro.netlify.app-FFC93C?style=for-the-badge&labelColor=16130D" alt="Portfolio"></a>
 <br>
 <a href="mailto:engthanoon1@gmail.com"><img src="https://img.shields.io/badge/Email-engthanoon1@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://wa.me/9647702790915"><img src="https://img.shields.io/badge/WhatsApp-+964_770_279_0915-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
@@ -20,14 +20,14 @@
 
 ---
 
-<a href="https://make1it.pythonanywhere.com">
+<a href="https://thanoon-pro.netlify.app/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.png">
-  <img src="assets/about-light.png" width="100%" alt="About me: I build complete apps, connect AI and hardware, train university students and publish research. Visit make1it.pythonanywhere.com">
+  <img src="assets/about-light.png" width="100%" alt="About me: I build complete apps, connect AI and hardware, train university students and publish research. Visit thanoon-pro.netlify.app">
 </picture>
 </a>
 
-<p align="center"><b>🌐 My website: <a href="https://make1it.pythonanywhere.com">make1it.pythonanywhere.com</a></b> — all 65 projects with screenshots, my experience and how to reach me.</p>
+<p align="center"><b>🌐 My portfolio: <a href="https://thanoon-pro.netlify.app/">thanoon-pro.netlify.app</a></b> — walk through my projects in a 3D gallery, with screenshots, demos and how to reach me.</p>
 
 ---
 
@@ -48,7 +48,7 @@ It all runs from one command, with **zero manual steps**.
 <p align="center"><a href="https://github.com/Thanoon12k/My-Work"><img src="assets/pipeline.svg" width="100%" alt="Pipeline: 65 repos → run each app → screenshot → build site → deploy → live portfolio"></a></p>
 
 <p align="center">
-<a href="https://make1it.pythonanywhere.com"><b>🌐 See the live result</b></a> ·
+<a href="https://thanoon-pro.netlify.app/"><b>🌐 See my portfolio</b></a> ·
 <a href="https://github.com/Thanoon12k/My-Work"><b>🧩 Read the code</b></a>
 </p>
 
@@ -73,7 +73,7 @@ It all runs from one command, with **zero manual steps**.
 - 📣 **[Golden Code page](https://www.facebook.com/goldencode114)**: a Facebook page that runs itself. The code designs the post cards, and an AI agent publishes and tracks stats through the Graph API.
 - 🕌 **[Mosul Tourism](https://github.com/Thanoon12k/mosul1tourism)** and 💡 **[Fikra](https://github.com/Thanoon12k/Ideas-Store)**: bilingual Flask and Django web apps.
 
-<p align="center"><a href="https://make1it.pythonanywhere.com"><img src="https://img.shields.io/badge/All_65_projects_with_screenshots-→-16130D?style=for-the-badge&labelColor=FFC93C" alt="All projects"></a></p>
+<p align="center"><a href="https://thanoon-pro.netlify.app/"><img src="https://img.shields.io/badge/Walk_through_my_3D_portfolio-→-16130D?style=for-the-badge&labelColor=FFC93C" alt="My 3D portfolio"></a></p>
 
 ---
 
@@ -121,7 +121,7 @@ It all runs from one command, with **zero manual steps**.
 
 <a href="https://wa.me/9647702790915"><img src="https://img.shields.io/badge/WhatsApp-Chat_now-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
 <a href="mailto:engthanoon1@gmail.com"><img src="https://img.shields.io/badge/Email-Write_to_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://make1it.pythonanywhere.com"><img src="https://img.shields.io/badge/Portfolio-See_my_work-FFC93C?style=for-the-badge&labelColor=16130D" alt="Portfolio"></a>
+<a href="https://thanoon-pro.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-See_my_work-FFC93C?style=for-the-badge&labelColor=16130D" alt="Portfolio"></a>
 
 <sub>Be patient … the best things are built step by step.</sub>
 
